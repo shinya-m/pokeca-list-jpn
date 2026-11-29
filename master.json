@@ -923,6 +923,15 @@
             "updatedAt": "2026-09-16",
             "coverImageUrl": "https://www.pokemon-card.com/products/2026/images/30th_celebration.jpg",
             "jsonUrl": "https://shinya-m.github.io/pokeca-list-jpn/packs/M/M6a.json"
+        },
+        {
+            "id": "M7",
+            "seriesId": "M",
+            "name": "ハドウシーカー",
+            "totalCards": 114,
+            "updatedAt": "2026-11-27",
+            "coverImageUrl": "https://www.pokemon-card.com/products/2026/images/hadouseeker.jpg",
+            "jsonUrl": "https://shinya-m.github.io/pokeca-list-jpn/packs/M/M7.json"
         }
     ]
 }
