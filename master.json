@@ -352,7 +352,7 @@
             "id": "S1W",
             "seriesId": "S",
             "name": "ソード",
-            "totalCards": 60,
+            "totalCards": 75,
             "updatedAt": "2019-12-06",
             "coverImageUrl": "https://www.pokemon-card.com/products/2019/images/1401_S1w_pillow_img.jpg",
             "jsonUrl": "https://shinya-m.github.io/pokeca-list-jpn/packs/S/S1W.json"
@@ -361,7 +361,7 @@
             "id": "S1H",
             "seriesId": "S",
             "name": "シールド",
-            "totalCards": 60,
+            "totalCards": 75,
             "updatedAt": "2019-12-06",
             "coverImageUrl": "https://www.pokemon-card.com/products/2019/images/1402_S1h_pillow_img.jpg",
             "jsonUrl": "https://shinya-m.github.io/pokeca-list-jpn/packs/S/S1H.json"

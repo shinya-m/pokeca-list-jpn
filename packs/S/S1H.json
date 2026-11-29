@@ -138,20 +138,20 @@
             "id": "S1H-020",
             "number": "020/060",
             "name": "モルペコVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037690_P_MORUPEKOVMAX.jpg"
         },
         {
             "id": "S1H-021",
             "number": "021/060",
-            "name": "ガラル ポニータ",
+            "name": "ガラルポニータ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037691_P_GARARUPONITA.jpg"
         },
         {
             "id": "S1H-022",
             "number": "022/060",
-            "name": "ガラル ギャロップ",
+            "name": "ガラルギャロップ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037692_P_GARARUGYAROPPU.jpg"
         },
@@ -228,21 +228,21 @@
         {
             "id": "S1H-033",
             "number": "033/060",
-            "name": "ガラル ジグザグマ",
+            "name": "ガラルジグザグマ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037703_P_GARARUJIGUZAGUMA.jpg"
         },
         {
             "id": "S1H-034",
             "number": "034/060",
-            "name": "ガラル マッスグマ",
+            "name": "ガラルマッスグマ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037704_P_GARARUMASSUGUMA.jpg"
         },
         {
             "id": "S1H-035",
             "number": "035/060",
-            "name": "ガラル タチフサグマ",
+            "name": "ガラルタチフサグマ",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037705_P_GARARUTACHIFUSAGUMA.jpg"
         },
@@ -320,7 +320,7 @@
             "id": "S1H-046",
             "number": "046/060",
             "name": "カビゴンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037716_P_KABIGONVMAX.jpg"
         },
         {
@@ -476,6 +476,55 @@
             "name": "マリィ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1H/037883_T_MARII.jpg"
+        },
+        {
+            "id": "S1H-069",
+            "number": "069/060",
+            "name": "モルペコVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01h/10069.jpg"
+        },
+        {
+            "id": "S1H-070",
+            "number": "070/060",
+            "name": "カビゴンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01h/10070.jpg"
+        },
+        {
+            "id": "S1H-071",
+            "number": "071/060",
+            "name": "エール団のしたっぱ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01h/10071.jpg"
+        },
+        {
+            "id": "S1H-072",
+            "number": "072/060",
+            "name": "マリィ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01h/10072.jpg"
+        },
+        {
+            "id": "S1H-073",
+            "number": "073/060",
+            "name": "ザマゼンタV",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01h/10073.jpg"
+        },
+        {
+            "id": "S1H-074",
+            "number": "074/060",
+            "name": "クイックボール",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01h/10074.jpg"
+        },
+        {
+            "id": "S1H-075",
+            "number": "075/060",
+            "name": "メタルソーサー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01h/10075.jpg"
         }
     ]
 }

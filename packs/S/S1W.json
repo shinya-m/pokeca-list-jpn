@@ -103,7 +103,7 @@
             "id": "S1W-015",
             "number": "015/060",
             "name": "ラプラスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037625_P_RAPURASUVMAX.jpg"
         },
         {
@@ -243,7 +243,7 @@
             "id": "S1W-035",
             "number": "035/060",
             "name": "イシヘンジンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037645_P_ISHIHENJINVMAX.jpg"
         },
         {
@@ -277,14 +277,14 @@
         {
             "id": "S1W-040",
             "number": "040/060",
-            "name": "ガラル ニャース",
+            "name": "ガラルニャース",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037650_P_GARARUNYASU.jpg"
         },
         {
             "id": "S1W-041",
             "number": "041/060",
-            "name": "ガラル ニャイキング",
+            "name": "ガラルニャイキング",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037651_P_GARARUNYAIKINGU.jpg"
         },
@@ -305,7 +305,7 @@
         {
             "id": "S1W-044",
             "number": "044/060",
-            "name": "ガラル マッギョ",
+            "name": "ガラルマッギョ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037654_P_GARARUMAGGYO.jpg"
         },
@@ -410,7 +410,7 @@
         {
             "id": "S1W-059",
             "number": "059/060",
-            "name": "博士の研究",
+            "name": "博士の研究[マグノリア博士]",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037669_T_HAKASENOKENKYUUMAGUNORIAHAKASE.jpg"
         },
@@ -466,7 +466,7 @@
         {
             "id": "S1W-067",
             "number": "067/060",
-            "name": "博士の研究",
+            "name": "博士の研究[マグノリア博士]",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037874_T_HAKASENOKENKYUUMAGUNORIAHAKASE.jpg"
         },
@@ -476,6 +476,55 @@
             "name": "ビート",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1W/037875_T_BITO.jpg"
+        },
+        {
+            "id": "S1W-069",
+            "number": "069/060",
+            "name": "ラプラスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01w/10069.jpg"
+        },
+        {
+            "id": "S1W-070",
+            "number": "070/060",
+            "name": "イシヘンジンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01w/10070.jpg"
+        },
+        {
+            "id": "S1W-071",
+            "number": "071/060",
+            "name": "博士の研究[マグノリア博士]",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01w/10071.jpg"
+        },
+        {
+            "id": "S1W-072",
+            "number": "072/060",
+            "name": "ビート",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01w/10072.jpg"
+        },
+        {
+            "id": "S1W-073",
+            "number": "073/060",
+            "name": "ザシアンV",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01w/10073.jpg"
+        },
+        {
+            "id": "S1W-074",
+            "number": "074/060",
+            "name": "ふつうのつりざお",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01w/10074.jpg"
+        },
+        {
+            "id": "S1W-075",
+            "number": "075/060",
+            "name": "ふうせん",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01w/10075.jpg"
         }
     ]
 }
