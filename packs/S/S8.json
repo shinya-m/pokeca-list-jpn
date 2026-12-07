@@ -102,8 +102,8 @@
         {
             "id": "S8-015",
             "number": "015/100",
-            "name": "シャンデラVMAX",
-            "rarity": "-",
+            "name": "シャンデラVMAX(エラー版：目の外側の線あり)",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/039977_P_SHANDERAVMAX.jpg"
         },
         {
@@ -243,7 +243,7 @@
             "id": "S8-035",
             "number": "035/100",
             "name": "パルスワンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/039997_P_PARUSUWANVMAX.jpg"
         },
         {
@@ -278,7 +278,7 @@
             "id": "S8-040",
             "number": "040/100",
             "name": "ミュウVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040002_P_MYUUVMAX.jpg"
         },
         {
@@ -298,14 +298,14 @@
         {
             "id": "S8-043",
             "number": "043/100",
-            "name": "ガラル サニーゴ",
+            "name": "ガラルサニーゴ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040005_P_GARARUSANIGO.jpg"
         },
         {
             "id": "S8-044",
             "number": "044/100",
-            "name": "ガラル サニゴーン",
+            "name": "ガラルサニゴーン",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040006_P_GARARUSANIGON.jpg"
         },
@@ -410,21 +410,21 @@
         {
             "id": "S8-059",
             "number": "059/100",
-            "name": "ガラル ジグザグマ",
+            "name": "ガラルジグザグマ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040021_P_GARARUJIGUZAGUMA.jpg"
         },
         {
             "id": "S8-060",
             "number": "060/100",
-            "name": "ガラル マッスグマ",
+            "name": "ガラルマッスグマ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040022_P_GARARUMASSUGUMA.jpg"
         },
         {
             "id": "S8-061",
             "number": "061/100",
-            "name": "ガラル タチフサグマ",
+            "name": "ガラルタチフサグマ",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040023_P_GARARUTACHIFUSAGUMA.jpg"
         },
@@ -600,7 +600,7 @@
             "id": "S8-086",
             "number": "086/100",
             "name": "ヨクバリスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040048_P_YOKUBARISUVMAX.jpg"
         },
         {
@@ -805,6 +805,104 @@
             "name": "ポッドとデントとコーン",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S8/040113_T_PODDOTODENTOTOKON.jpg"
+        },
+        {
+            "id": "S8-116",
+            "number": "116/100",
+            "name": "シャンデラVMAX(エラー版：目の外側の線あり)",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10116.jpg"
+        },
+        {
+            "id": "S8-117",
+            "number": "117/100",
+            "name": "パルスワンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10117.jpg"
+        },
+        {
+            "id": "S8-118",
+            "number": "118/100",
+            "name": "ミュウVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10118.jpg"
+        },
+        {
+            "id": "S8-119",
+            "number": "119/100",
+            "name": "ミュウVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10119.jpg"
+        },
+        {
+            "id": "S8-120",
+            "number": "120/100",
+            "name": "ヨクバリスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10120.jpg"
+        },
+        {
+            "id": "S8-121",
+            "number": "121/100",
+            "name": "カゲツ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10121.jpg"
+        },
+        {
+            "id": "S8-122",
+            "number": "122/100",
+            "name": "カミツレのきらめき",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10122.jpg"
+        },
+        {
+            "id": "S8-123",
+            "number": "123/100",
+            "name": "ダンサー",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10123.jpg"
+        },
+        {
+            "id": "S8-124",
+            "number": "124/100",
+            "name": "ポッドとデントとコーン",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10124.jpg"
+        },
+        {
+            "id": "S8-125",
+            "number": "125/100",
+            "name": "モココ",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10125.jpg"
+        },
+        {
+            "id": "S8-126",
+            "number": "126/100",
+            "name": "パワータブレット",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10126.jpg"
+        },
+        {
+            "id": "S8-127",
+            "number": "127/100",
+            "name": "トレーニングコート",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10127.jpg"
+        },
+        {
+            "id": "S8-128",
+            "number": "128/100",
+            "name": "基本草エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10128.jpg"
+        },
+        {
+            "id": "S8-129",
+            "number": "129/100",
+            "name": "基本炎エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s08/10129.jpg"
         }
     ]
 }

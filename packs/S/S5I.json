@@ -54,7 +54,7 @@
             "id": "S5I-008",
             "number": "008/070",
             "name": "アップリューVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5I/039068_P_APPURYUVMAX.jpg"
         },
         {
@@ -124,7 +124,7 @@
             "id": "S5I-018",
             "number": "018/070",
             "name": "カプ・コケコVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5I/039078_P_KAPUKOKEKOVMAX.jpg"
         },
         {
@@ -144,7 +144,7 @@
         {
             "id": "S5I-021",
             "number": "021/070",
-            "name": "ガラル ヤドン",
+            "name": "ガラルヤドン",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5I/039081_P_GARARUYADON.jpg"
         },
@@ -257,7 +257,7 @@
             "id": "S5I-037",
             "number": "037/070",
             "name": "いちげきウーラオスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5I/039097_P_ICHIGEKIURAOSUVMAX.jpg"
         },
         {
@@ -284,7 +284,7 @@
         {
             "id": "S5I-041",
             "number": "041/070",
-            "name": "ガラル ヤドラン",
+            "name": "ガラルヤドラン",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5I/039101_P_GARARUYADORAN.jpg"
         },
@@ -567,6 +567,76 @@
             "name": "マスタード いちげきのかた",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5I/039267_T_MASUTADOICHIGEKINOKATA.jpg"
+        },
+        {
+            "id": "S5I-082",
+            "number": "082/070",
+            "name": "アップリューVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10082.jpg"
+        },
+        {
+            "id": "S5I-083",
+            "number": "083/070",
+            "name": "カプ・コケコVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10083.jpg"
+        },
+        {
+            "id": "S5I-084",
+            "number": "084/070",
+            "name": "いちげきウーラオスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10084.jpg"
+        },
+        {
+            "id": "S5I-085",
+            "number": "085/070",
+            "name": "いちげきウーラオスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10085.jpg"
+        },
+        {
+            "id": "S5I-086",
+            "number": "086/070",
+            "name": "シバ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10086.jpg"
+        },
+        {
+            "id": "S5I-087",
+            "number": "087/070",
+            "name": "フヨウ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10087.jpg"
+        },
+        {
+            "id": "S5I-088",
+            "number": "088/070",
+            "name": "マスタード いちげきのかた",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10088.jpg"
+        },
+        {
+            "id": "S5I-089",
+            "number": "089/070",
+            "name": "ヘルガー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10089.jpg"
+        },
+        {
+            "id": "S5I-090",
+            "number": "090/070",
+            "name": "学習装置",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10090.jpg"
+        },
+        {
+            "id": "S5I-091",
+            "number": "091/070",
+            "name": "いちげきエネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05i/10091.jpg"
         }
     ]
 }

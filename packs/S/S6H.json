@@ -194,20 +194,20 @@
             "id": "S6H-028",
             "number": "028/070",
             "name": "はくばバドレックスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039388_P_HAKUBABADOREKKUSUVMAX.jpg"
         },
         {
             "id": "S6H-029",
             "number": "029/070",
-            "name": "ガラル ギャロップV",
+            "name": "ガラルギャロップV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039389_P_GARARUGYAROPPUV.jpg"
         },
         {
             "id": "S6H-030",
             "number": "030/070",
-            "name": "ガラル ヤドン",
+            "name": "ガラルヤドン",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039390_P_GARARUYADON.jpg"
         },
@@ -306,13 +306,13 @@
             "id": "S6H-044",
             "number": "044/070",
             "name": "サダイジャVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039404_P_SADAIJAVMAX.jpg"
         },
         {
             "id": "S6H-045",
             "number": "045/070",
-            "name": "ガラル ヤドキング",
+            "name": "ガラルヤドキング",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039405_P_GARARUYADOKINGU.jpg"
         },
@@ -404,7 +404,7 @@
             "id": "S6H-058",
             "number": "058/070",
             "name": "トルネロスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039418_P_TORUNEROSUVMAX.jpg"
         },
         {
@@ -515,14 +515,14 @@
         {
             "id": "S6H-074",
             "number": "074/070",
-            "name": "ガラル ギャロップV",
+            "name": "ガラルギャロップV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039528_P_GARARUGYAROPPUV.jpg"
         },
         {
             "id": "S6H-075",
             "number": "075/070",
-            "name": "ガラル ギャロップV",
+            "name": "ガラルギャロップV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039529_P_GARARUGYAROPPUV.jpg"
         },
@@ -581,6 +581,90 @@
             "name": "メロン",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6H/039537_T_MERON.jpg"
+        },
+        {
+            "id": "S6H-084",
+            "number": "084/070",
+            "name": "はくばバドレックスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10084.jpg"
+        },
+        {
+            "id": "S6H-085",
+            "number": "085/070",
+            "name": "はくばバドレックスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10085.jpg"
+        },
+        {
+            "id": "S6H-086",
+            "number": "086/070",
+            "name": "サダイジャVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10086.jpg"
+        },
+        {
+            "id": "S6H-087",
+            "number": "087/070",
+            "name": "トルネロスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10087.jpg"
+        },
+        {
+            "id": "S6H-088",
+            "number": "088/070",
+            "name": "アスナ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10088.jpg"
+        },
+        {
+            "id": "S6H-089",
+            "number": "089/070",
+            "name": "ドクター",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10089.jpg"
+        },
+        {
+            "id": "S6H-090",
+            "number": "090/070",
+            "name": "ピオニー",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10090.jpg"
+        },
+        {
+            "id": "S6H-091",
+            "number": "091/070",
+            "name": "メロン",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10091.jpg"
+        },
+        {
+            "id": "S6H-092",
+            "number": "092/070",
+            "name": "ドータクン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10092.jpg"
+        },
+        {
+            "id": "S6H-093",
+            "number": "093/070",
+            "name": "おむかえちょうちん",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10093.jpg"
+        },
+        {
+            "id": "S6H-094",
+            "number": "094/070",
+            "name": "いかついメット",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10094.jpg"
+        },
+        {
+            "id": "S6H-095",
+            "number": "095/070",
+            "name": "基本水エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06h/10095.jpg"
         }
     ]
 }

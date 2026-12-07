@@ -208,7 +208,7 @@
             "id": "S11-030",
             "number": "030/100",
             "name": "キュレムVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/041834_P_KIXYUREMUVMAX.jpg"
         },
         {
@@ -397,7 +397,7 @@
             "id": "S11-057",
             "number": "057/100",
             "name": "プテラVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/041861_P_PUTERAVSTAR.jpg"
         },
         {
@@ -467,7 +467,7 @@
             "id": "S11-067",
             "number": "067/100",
             "name": "ドラピオンVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/041871_P_DORAPIONVSTAR.jpg"
         },
         {
@@ -543,14 +543,14 @@
         {
             "id": "S11-078",
             "number": "078/100",
-            "name": "ガラル マッギョ",
+            "name": "ガラルマッギョ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/041882_P_GARARUMAGGIXYO.jpg"
         },
         {
             "id": "S11-079",
             "number": "079/100",
-            "name": "ガラル ニャイキングV",
+            "name": "ガラルニャイキングV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/041883_P_GARARUNIXYAIKINGUV.jpg"
         },
@@ -565,7 +565,7 @@
             "id": "S11-081",
             "number": "081/100",
             "name": "ギラティナVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/041885_P_GIRATEINAVSTAR.jpg"
         },
         {
@@ -753,14 +753,14 @@
         {
             "id": "S11-108",
             "number": "108/100",
-            "name": "ガラル ニャイキングV",
+            "name": "ガラルニャイキングV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/042083_P_GARARUNIXYAIKINGUV.jpg"
         },
         {
             "id": "S11-109",
             "number": "109/100",
-            "name": "ガラル ニャイキングV",
+            "name": "ガラルニャイキングV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S11/042084_P_GARARUNIXYAIKINGUV.jpg"
         },

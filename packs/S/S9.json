@@ -89,7 +89,7 @@
             "id": "S9-013",
             "number": "013/100",
             "name": "シェイミVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040915_P_SHIEIMIVSTAR.jpg"
         },
         {
@@ -103,7 +103,7 @@
             "id": "S9-015",
             "number": "015/100",
             "name": "リザードンVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040917_P_RIZADONVSTAR.jpg"
         },
         {
@@ -348,7 +348,7 @@
             "id": "S9-050",
             "number": "050/100",
             "name": "エルフーンVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040952_P_ERUFUNVSTAR.jpg"
         },
         {
@@ -586,7 +586,7 @@
             "id": "S9-084",
             "number": "084/100",
             "name": "アルセウスVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040986_P_ARUSEUSUVSTAR.jpg"
         },
         {
@@ -662,7 +662,7 @@
         {
             "id": "S9-095",
             "number": "095/100",
-            "name": "博士の研究",
+            "name": "博士の研究[ナナカマド博士]",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040997_T_HAKASENOKENKIXYUUNANAKAMADOHAKASE.jpg"
         },
@@ -676,7 +676,7 @@
         {
             "id": "S9-097",
             "number": "097/100",
-            "name": "ボスの指令",
+            "name": "ボスの指令[アカギ]",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040999_T_BOSUNOSHIREIAKAGI.jpg"
         },

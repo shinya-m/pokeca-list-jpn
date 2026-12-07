@@ -54,7 +54,7 @@
             "id": "S5a-008",
             "number": "008/070",
             "name": "バシャーモVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039275_P_BASHAMOVMAX.jpg"
         },
         {
@@ -166,13 +166,13 @@
             "id": "S5a-024",
             "number": "024/070",
             "name": "パッチラゴンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039291_P_PACCHIRAGONVMAX.jpg"
         },
         {
             "id": "S5a-025",
             "number": "025/070",
-            "name": "ガラル フリーザーV",
+            "name": "ガラルフリーザーV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039292_P_GARARUFURIZAV.jpg"
         },
@@ -242,21 +242,21 @@
         {
             "id": "S5a-035",
             "number": "035/070",
-            "name": "ガラル カモネギ",
+            "name": "ガラルカモネギ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039302_P_GARARUKAMONEGI.jpg"
         },
         {
             "id": "S5a-036",
             "number": "036/070",
-            "name": "ガラル ネギガナイト",
+            "name": "ガラルネギガナイト",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039303_P_GARARUNEGIGANAITO.jpg"
         },
         {
             "id": "S5a-037",
             "number": "037/070",
-            "name": "ガラル サンダーV",
+            "name": "ガラルサンダーV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039304_P_GARARUSANDAV.jpg"
         },
@@ -284,14 +284,14 @@
         {
             "id": "S5a-041",
             "number": "041/070",
-            "name": "ガラル デスマス",
+            "name": "ガラルデスマス",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039308_P_GARARUDESUMASU.jpg"
         },
         {
             "id": "S5a-042",
             "number": "042/070",
-            "name": "ガラル デスバーン",
+            "name": "ガラルデスバーン",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039309_P_GARARUDESUBAN.jpg"
         },
@@ -312,22 +312,22 @@
         {
             "id": "S5a-045",
             "number": "045/070",
-            "name": "ガラル ファイヤーV",
+            "name": "ガラルファイヤーV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039312_P_GARARUFAIYAV.jpg"
         },
         {
             "id": "S5a-046",
             "number": "046/070",
-            "name": "ガラル ヤドキングV",
+            "name": "ガラルヤドキングV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039313_P_GARARUYADOKINGUV.jpg"
         },
         {
             "id": "S5a-047",
             "number": "047/070",
-            "name": "ガラル ヤドキングVMAX",
-            "rarity": "-",
+            "name": "ガラルヤドキングVMAX",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039314_P_GARARUYADOKINGUVMAX.jpg"
         },
         {
@@ -508,56 +508,56 @@
         {
             "id": "S5a-073",
             "number": "073/070",
-            "name": "ガラル フリーザーV",
+            "name": "ガラルフリーザーV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039348_P_GARARUFURIZAV.jpg"
         },
         {
             "id": "S5a-074",
             "number": "074/070",
-            "name": "ガラル フリーザーV",
+            "name": "ガラルフリーザーV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039349_P_GARARUFURIZAV.jpg"
         },
         {
             "id": "S5a-075",
             "number": "075/070",
-            "name": "ガラル サンダーV",
+            "name": "ガラルサンダーV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039350_P_GARARUSANDAV.jpg"
         },
         {
             "id": "S5a-076",
             "number": "076/070",
-            "name": "ガラル サンダーV",
+            "name": "ガラルサンダーV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039351_P_GARARUSANDAV.jpg"
         },
         {
             "id": "S5a-077",
             "number": "077/070",
-            "name": "ガラル ファイヤーV",
+            "name": "ガラルファイヤーV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039352_P_GARARUFAIYAV.jpg"
         },
         {
             "id": "S5a-078",
             "number": "078/070",
-            "name": "ガラル ファイヤーV",
+            "name": "ガラルファイヤーV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039353_P_GARARUFAIYAV.jpg"
         },
         {
             "id": "S5a-079",
             "number": "079/070",
-            "name": "ガラル ヤドキングV",
+            "name": "ガラルヤドキングV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039354_P_GARARUYADOKINGUV.jpg"
         },
         {
             "id": "S5a-080",
             "number": "080/070",
-            "name": "ガラル ヤドキングV",
+            "name": "ガラルヤドキングV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039355_P_GARARUYADOKINGUV.jpg"
         },
@@ -588,6 +588,90 @@
             "name": "トウキ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5a/039359_T_TOUKI.jpg"
+        },
+        {
+            "id": "S5a-085",
+            "number": "085/070",
+            "name": "バシャーモVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10085.jpg"
+        },
+        {
+            "id": "S5a-086",
+            "number": "086/070",
+            "name": "バシャーモVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10086.jpg"
+        },
+        {
+            "id": "S5a-087",
+            "number": "087/070",
+            "name": "パッチラゴンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10087.jpg"
+        },
+        {
+            "id": "S5a-088",
+            "number": "088/070",
+            "name": "ガラルヤドキングVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10088.jpg"
+        },
+        {
+            "id": "S5a-089",
+            "number": "089/070",
+            "name": "カリンの信念",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10089.jpg"
+        },
+        {
+            "id": "S5a-090",
+            "number": "090/070",
+            "name": "クララ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10090.jpg"
+        },
+        {
+            "id": "S5a-091",
+            "number": "091/070",
+            "name": "セイボリー",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10091.jpg"
+        },
+        {
+            "id": "S5a-092",
+            "number": "092/070",
+            "name": "トウキ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10092.jpg"
+        },
+        {
+            "id": "S5a-093",
+            "number": "093/070",
+            "name": "カビゴン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10093.jpg"
+        },
+        {
+            "id": "S5a-094",
+            "number": "094/070",
+            "name": "うねりの扇",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10094.jpg"
+        },
+        {
+            "id": "S5a-095",
+            "number": "095/070",
+            "name": "活力の壺",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10095.jpg"
+        },
+        {
+            "id": "S5a-096",
+            "number": "096/070",
+            "name": "基本闘エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05a/10096.jpg"
         }
     ]
 }

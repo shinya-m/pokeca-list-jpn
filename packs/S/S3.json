@@ -102,7 +102,7 @@
         {
             "id": "S3-015",
             "number": "015/100",
-            "name": "ガラル ヒヒダルマ",
+            "name": "ガラルヒヒダルマ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038153_P_GARARUHIHIDARUMA.jpg"
         },
@@ -137,7 +137,7 @@
         {
             "id": "S3-020",
             "number": "020/100",
-            "name": "ガラル ダルマッカ",
+            "name": "ガラルダルマッカ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038158_P_GARARUDARUMAKKA.jpg"
         },
@@ -187,7 +187,7 @@
             "id": "S3-027",
             "number": "027/100",
             "name": "カジリガメVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038165_P_KAJIRIGAMEVMAX.jpg"
         },
         {
@@ -298,7 +298,7 @@
         {
             "id": "S3-043",
             "number": "043/100",
-            "name": "ガラル サニゴーンV",
+            "name": "ガラルサニゴーンV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038181_P_GARARUSANIGONV.jpg"
         },
@@ -375,21 +375,21 @@
         {
             "id": "S3-054",
             "number": "054/100",
-            "name": "ガラル ジグザグマ",
+            "name": "ガラルジグザグマ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038192_P_GARARUJIGUZAGUMA.jpg"
         },
         {
             "id": "S3-055",
             "number": "055/100",
-            "name": "ガラル マッスグマ",
+            "name": "ガラルマッスグマ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038193_P_GARARUMASSUGUMA.jpg"
         },
         {
             "id": "S3-056",
             "number": "056/100",
-            "name": "ガラル タチフサグマ",
+            "name": "ガラルタチフサグマ",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038194_P_GARARUTACHIFUSAGUMA.jpg"
         },
@@ -453,7 +453,7 @@
             "id": "S3-065",
             "number": "065/100",
             "name": "ムゲンダイナVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038203_P_MUGENDAINAVMAX.jpg"
         },
         {
@@ -467,7 +467,7 @@
             "id": "S3-067",
             "number": "067/100",
             "name": "ハッサムVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038205_P_HASSAMUVMAX.jpg"
         },
         {
@@ -565,7 +565,7 @@
             "id": "S3-081",
             "number": "081/100",
             "name": "ボーマンダVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038219_P_BOMANDAVMAX.jpg"
         },
         {
@@ -718,7 +718,7 @@
         {
             "id": "S3-103",
             "number": "103/100",
-            "name": "ガラル サニゴーンV",
+            "name": "ガラルサニゴーンV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038485_P_GARARUSANIGONV.jpg"
         },
@@ -770,6 +770,69 @@
             "name": "ローズ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3/038492_T_ROZU.jpg"
+        },
+        {
+            "id": "S3-111",
+            "number": "111/100",
+            "name": "カジリガメVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10111.jpg"
+        },
+        {
+            "id": "S3-112",
+            "number": "112/100",
+            "name": "ムゲンダイナVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10112.jpg"
+        },
+        {
+            "id": "S3-113",
+            "number": "113/100",
+            "name": "ハッサムVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10113.jpg"
+        },
+        {
+            "id": "S3-114",
+            "number": "114/100",
+            "name": "ボーマンダVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10114.jpg"
+        },
+        {
+            "id": "S3-115",
+            "number": "115/100",
+            "name": "ネズ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10115.jpg"
+        },
+        {
+            "id": "S3-116",
+            "number": "116/100",
+            "name": "ローズ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10116.jpg"
+        },
+        {
+            "id": "S3-117",
+            "number": "117/100",
+            "name": "セキタンザン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10117.jpg"
+        },
+        {
+            "id": "S3-118",
+            "number": "118/100",
+            "name": "ターボパッチ",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10118.jpg"
+        },
+        {
+            "id": "S3-119",
+            "number": "119/100",
+            "name": "キャプチャーエネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03/10119.jpg"
         }
     ]
 }

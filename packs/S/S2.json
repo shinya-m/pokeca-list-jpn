@@ -179,14 +179,14 @@
         {
             "id": "S2-026",
             "number": "026/096",
-            "name": "ガラル ダルマッカ",
+            "name": "ガラルダルマッカ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037910_P_GARARUDARUMAKKA.jpg"
         },
         {
             "id": "S2-027",
             "number": "027/096",
-            "name": "ガラル ヒヒダルマ",
+            "name": "ガラルヒヒダルマ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037911_P_GARARUHIHIDARUMA.jpg"
         },
@@ -257,7 +257,7 @@
             "id": "S2-037",
             "number": "037/096",
             "name": "ストリンダーVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037921_P_SUTORINDAVMAX.jpg"
         },
         {
@@ -348,7 +348,7 @@
             "id": "S2-050",
             "number": "050/096",
             "name": "ドラパルトVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037934_P_DORAPARUTOVMAX.jpg"
         },
         {
@@ -389,14 +389,14 @@
         {
             "id": "S2-056",
             "number": "056/096",
-            "name": "ガラル デスマス",
+            "name": "ガラルデスマス",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037940_P_GARARUDESUMASU.jpg"
         },
         {
             "id": "S2-057",
             "number": "057/096",
-            "name": "ガラル デスバーン",
+            "name": "ガラルデスバーン",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037941_P_GARARUDESUBAN.jpg"
         },
@@ -445,7 +445,7 @@
         {
             "id": "S2-064",
             "number": "064/096",
-            "name": "ガラル マタドガス",
+            "name": "ガラルマタドガス",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037948_P_GARARUMATADOGASU.jpg"
         },
@@ -495,7 +495,7 @@
             "id": "S2-071",
             "number": "071/096",
             "name": "カラマネロVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037955_P_KARAMANEROVMAX.jpg"
         },
         {
@@ -530,7 +530,7 @@
             "id": "S2-076",
             "number": "076/096",
             "name": "ダイオウドウVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037960_P_DAIOUDOUVMAX.jpg"
         },
         {
@@ -641,7 +641,7 @@
         {
             "id": "S2-092",
             "number": "092/096",
-            "name": "ボスの指令",
+            "name": "ボスの指令[サカキ]",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/037976_T_BOSUNOSHIREISAKAKI.jpg"
         },
@@ -739,9 +739,72 @@
         {
             "id": "S2-106",
             "number": "106/096",
-            "name": "ボスの指令",
+            "name": "ボスの指令[サカキ]",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2/038062_T_BOSUNOSHIREISAKAKI.jpg"
+        },
+        {
+            "id": "S2-107",
+            "number": "107/096",
+            "name": "ストリンダーVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10107.jpg"
+        },
+        {
+            "id": "S2-108",
+            "number": "108/096",
+            "name": "ドラパルトVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10108.jpg"
+        },
+        {
+            "id": "S2-109",
+            "number": "109/096",
+            "name": "カラマネロVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10109.jpg"
+        },
+        {
+            "id": "S2-110",
+            "number": "110/096",
+            "name": "ダイオウドウVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10110.jpg"
+        },
+        {
+            "id": "S2-111",
+            "number": "111/096",
+            "name": "オリーヴ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10111.jpg"
+        },
+        {
+            "id": "S2-112",
+            "number": "112/096",
+            "name": "ボスの指令[サカキ]",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10112.jpg"
+        },
+        {
+            "id": "S2-113",
+            "number": "113/096",
+            "name": "ガラルニャイキング",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10113.jpg"
+        },
+        {
+            "id": "S2-114",
+            "number": "114/096",
+            "name": "回収ネット",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10114.jpg"
+        },
+        {
+            "id": "S2-115",
+            "number": "115/096",
+            "name": "ツールスクラッパー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02/10115.jpg"
         }
     ]
 }

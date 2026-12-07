@@ -61,7 +61,7 @@
             "id": "S1a-009",
             "number": "009/070",
             "name": "ゴリランダーVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037806_P_GORIRANDAVMAX.jpg"
         },
         {
@@ -117,20 +117,20 @@
             "id": "S1a-017",
             "number": "017/070",
             "name": "エースバーンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037814_P_ESUBANVMAX.jpg"
         },
         {
             "id": "S1a-018",
             "number": "018/070",
-            "name": "ガラル バリヤード",
+            "name": "ガラルバリヤード",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037815_P_GARARUBARIYADO.jpg"
         },
         {
             "id": "S1a-019",
             "number": "019/070",
-            "name": "ガラル バリコオル",
+            "name": "ガラルバリコオル",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037816_P_GARARUBARIKOORU.jpg"
         },
@@ -159,7 +159,7 @@
             "id": "S1a-023",
             "number": "023/070",
             "name": "インテレオンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037820_P_INTEREONVMAX.jpg"
         },
         {
@@ -249,14 +249,14 @@
         {
             "id": "S1a-036",
             "number": "036/070",
-            "name": "ガラル サニーゴ",
+            "name": "ガラルサニーゴ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037833_P_GARARUSANIGO.jpg"
         },
         {
             "id": "S1a-037",
             "number": "037/070",
-            "name": "ガラル サニゴーン",
+            "name": "ガラルサニゴーン",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037834_P_GARARUSANIGON.jpg"
         },
@@ -291,14 +291,14 @@
         {
             "id": "S1a-042",
             "number": "042/070",
-            "name": "ガラル カモネギ",
+            "name": "ガラルカモネギ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037839_P_GARARUKAMONEGI.jpg"
         },
         {
             "id": "S1a-043",
             "number": "043/070",
-            "name": "ガラル ネギガナイト",
+            "name": "ガラルネギガナイト",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037840_P_GARARUNEGIGANAITO.jpg"
         },
@@ -546,6 +546,62 @@
             "name": "ヤロー",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S1a/037988_T_YARO.jpg"
+        },
+        {
+            "id": "S1a-079",
+            "number": "079/070",
+            "name": "ゴリランダーVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10079.jpg"
+        },
+        {
+            "id": "S1a-080",
+            "number": "080/070",
+            "name": "エースバーンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10080.jpg"
+        },
+        {
+            "id": "S1a-081",
+            "number": "081/070",
+            "name": "インテレオンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10081.jpg"
+        },
+        {
+            "id": "S1a-082",
+            "number": "082/070",
+            "name": "ソニア",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10082.jpg"
+        },
+        {
+            "id": "S1a-083",
+            "number": "083/070",
+            "name": "ヤロー",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10083.jpg"
+        },
+        {
+            "id": "S1a-084",
+            "number": "084/070",
+            "name": "モスノウ",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10084.jpg"
+        },
+        {
+            "id": "S1a-085",
+            "number": "085/070",
+            "name": "大きなおまもり",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10085.jpg"
+        },
+        {
+            "id": "S1a-086",
+            "number": "086/070",
+            "name": "ツインエネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s01a/10086.jpg"
         }
     ]
 }

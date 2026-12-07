@@ -236,7 +236,7 @@
             "id": "S12-034",
             "number": "034/098",
             "name": "レジエレキVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042126_P_REJIEREKIVMAX.jpg"
         },
         {
@@ -250,7 +250,7 @@
             "id": "S12-036",
             "number": "036/098",
             "name": "アンノーンVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042128_P_ANNONVSTAR.jpg"
         },
         {
@@ -319,7 +319,7 @@
         {
             "id": "S12-046",
             "number": "046/098",
-            "name": "ヒスイ ウインディV",
+            "name": "ヒスイウインディV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042138_P_HISUIUINDEIV.jpg"
         },
@@ -438,14 +438,14 @@
         {
             "id": "S12-063",
             "number": "063/098",
-            "name": "ガラル ニャース",
+            "name": "ガラルニャース",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042155_P_GARARUNIXYASU.jpg"
         },
         {
             "id": "S12-064",
             "number": "064/098",
-            "name": "ガラル ニャイキング",
+            "name": "ガラルニャイキング",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042156_P_GARARUNIXYAIKINGU.jpg"
         },
@@ -527,6 +527,20 @@
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042167_P_JIGARUDE.jpg"
         },
         {
+            "id": "S12-076",
+            "number": "076/098",
+            "name": "レジドラゴV",
+            "rarity": "RR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s12/10076.jpg"
+        },
+        {
+            "id": "S12-077",
+            "number": "077/098",
+            "name": "レジドラゴVSTAR",
+            "rarity": "RRR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s12/10077.jpg"
+        },
+        {
             "id": "S12-078",
             "number": "078/098",
             "name": "ケンタロス",
@@ -544,7 +558,7 @@
             "id": "S12-080",
             "number": "080/098",
             "name": "ルギアVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042172_P_RUGIAVSTAR.jpg"
         },
         {
@@ -578,7 +592,7 @@
         {
             "id": "S12-085",
             "number": "085/098",
-            "name": "ヒスイ ウォーグル",
+            "name": "ヒスイウォーグル",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042177_P_HISUIUOGURU.jpg"
         },
@@ -711,7 +725,7 @@
         {
             "id": "S12-104",
             "number": "104/098",
-            "name": "ヒスイ ウインディV",
+            "name": "ヒスイウインディV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12/042536_P_HISUIUINDEIV.jpg"
         },

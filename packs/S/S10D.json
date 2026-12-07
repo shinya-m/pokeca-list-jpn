@@ -39,22 +39,22 @@
         {
             "id": "S10D-006",
             "number": "006/067",
-            "name": "ヒスイ ドレディア",
+            "name": "ヒスイドレディア",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041367_P_HISUIDOREDEIA.jpg"
         },
         {
             "id": "S10D-007",
             "number": "007/067",
-            "name": "ヒスイ ドレディアV",
+            "name": "ヒスイドレディアV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041368_P_HISUIDOREDEIAV.jpg"
         },
         {
             "id": "S10D-008",
             "number": "008/067",
-            "name": "ヒスイ ドレディアVSTAR",
-            "rarity": "-",
+            "name": "ヒスイドレディアVSTAR",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041369_P_HISUIDOREDEIAVSTAR.jpg"
         },
         {
@@ -158,7 +158,7 @@
         {
             "id": "S10D-023",
             "number": "023/067",
-            "name": "ヒスイ バクフーン",
+            "name": "ヒスイバクフーン",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041384_P_HISUIBAKUFUN.jpg"
         },
@@ -200,14 +200,14 @@
         {
             "id": "S10D-029",
             "number": "029/067",
-            "name": "ヒスイ ガーディ",
+            "name": "ヒスイガーディ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041390_P_HISUIGADEI.jpg"
         },
         {
             "id": "S10D-030",
             "number": "030/067",
-            "name": "ヒスイ ウインディ",
+            "name": "ヒスイウインディ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041391_P_HISUIUINDEI.jpg"
         },
@@ -229,7 +229,7 @@
             "id": "S10D-033",
             "number": "033/067",
             "name": "カイリキーVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041394_P_KAIRIKIVMAX.jpg"
         },
         {
@@ -284,7 +284,7 @@
         {
             "id": "S10D-041",
             "number": "041/067",
-            "name": "ヒスイ ダイケンキ",
+            "name": "ヒスイダイケンキ",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041402_P_HISUIDAIKENKI.jpg"
         },
@@ -341,7 +341,7 @@
             "id": "S10D-049",
             "number": "049/067",
             "name": "オリジンディアルガVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041410_P_ORIJINDEIARUGAVSTAR.jpg"
         },
         {
@@ -389,7 +389,7 @@
         {
             "id": "S10D-056",
             "number": "056/067",
-            "name": "ヒスイ ウォーグル",
+            "name": "ヒスイウォーグル",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041417_P_HISUIUOGURU.jpg"
         },
@@ -473,14 +473,14 @@
         {
             "id": "S10D-068",
             "number": "068/067",
-            "name": "ヒスイ ドレディアV",
+            "name": "ヒスイドレディアV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041640_P_HISUIDOREDEIAV.jpg"
         },
         {
             "id": "S10D-069",
             "number": "069/067",
-            "name": "ヒスイ ドレディアV",
+            "name": "ヒスイドレディアV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/041641_P_HISUIDOREDEIAV.jpg"
         },
@@ -557,7 +557,7 @@
         {
             "id": "S10D-080",
             "number": "080/067",
-            "name": "ヒスイ ドレディアVSTAR",
+            "name": "ヒスイドレディアVSTAR",
             "rarity": "HR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10D/044872_P_HISUIDOREDEIAVSTAR.jpg"
         },

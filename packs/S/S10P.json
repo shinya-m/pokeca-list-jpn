@@ -11,14 +11,14 @@
         {
             "id": "S10P-002",
             "number": "002/067",
-            "name": "ヒスイ ビリリダマ",
+            "name": "ヒスイビリリダマ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041430_P_HISUIBIRIRIDAMA.jpg"
         },
         {
             "id": "S10P-003",
             "number": "003/067",
-            "name": "ヒスイ マルマイン",
+            "name": "ヒスイマルマイン",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041431_P_HISUIMARUMAIN.jpg"
         },
@@ -103,7 +103,7 @@
             "id": "S10P-015",
             "number": "015/067",
             "name": "ヒードランVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041443_P_HIDORANVMAX.jpg"
         },
         {
@@ -159,7 +159,7 @@
             "id": "S10P-023",
             "number": "023/067",
             "name": "オリジンパルキアVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041451_P_ORIJINPARUKIAVSTAR.jpg"
         },
         {
@@ -172,7 +172,7 @@
         {
             "id": "S10P-025",
             "number": "025/067",
-            "name": "ヒスイ クレベース",
+            "name": "ヒスイクレベース",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041453_P_HISUIKUREBESU.jpg"
         },
@@ -285,27 +285,27 @@
             "id": "S10P-041",
             "number": "041/067",
             "name": "バサギリVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041469_P_BASAGIRIVSTAR.jpg"
         },
         {
             "id": "S10P-042",
             "number": "042/067",
-            "name": "ヒスイ ニューラ",
+            "name": "ヒスイニューラ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041470_P_HISUINIXYURA.jpg"
         },
         {
             "id": "S10P-043",
             "number": "043/067",
-            "name": "ヒスイ オオニューラ",
+            "name": "ヒスイオオニューラ",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041471_P_HISUIOONIXYURA.jpg"
         },
         {
             "id": "S10P-044",
             "number": "044/067",
-            "name": "ヒスイ オオニューラV",
+            "name": "ヒスイオオニューラV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041472_P_HISUIOONIXYURAV.jpg"
         },
@@ -515,14 +515,14 @@
         {
             "id": "S10P-074",
             "number": "074/067",
-            "name": "ヒスイ オオニューラV",
+            "name": "ヒスイオオニューラV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041657_P_HISUIOONIXYURAV.jpg"
         },
         {
             "id": "S10P-075",
             "number": "075/067",
-            "name": "ヒスイ オオニューラV",
+            "name": "ヒスイオオニューラV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10P/041658_P_HISUIOONIXYURAV.jpg"
         },

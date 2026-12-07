@@ -81,7 +81,7 @@
         {
             "id": "S7D-012",
             "number": "012/067",
-            "name": "ガラル フリーザー",
+            "name": "ガラルフリーザー",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039681_P_GARARUFURIZA.jpg"
         },
@@ -130,7 +130,7 @@
         {
             "id": "S7D-019",
             "number": "019/067",
-            "name": "ガラル サンダー",
+            "name": "ガラルサンダー",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039688_P_GARARUSANDA.jpg"
         },
@@ -173,13 +173,13 @@
             "id": "S7D-025",
             "number": "025/067",
             "name": "ルガルガンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039694_P_RUGARUGANVMAX.jpg"
         },
         {
             "id": "S7D-026",
             "number": "026/067",
-            "name": "ガラル ファイヤー",
+            "name": "ガラルファイヤー",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039695_P_GARARUFAIYA.jpg"
         },
@@ -215,7 +215,7 @@
             "id": "S7D-031",
             "number": "031/067",
             "name": "ダストダスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039700_P_DASUTODASUVMAX.jpg"
         },
         {
@@ -235,14 +235,14 @@
         {
             "id": "S7D-034",
             "number": "034/067",
-            "name": "ガラル ニャース",
+            "name": "ガラルニャース",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039703_P_GARARUNYASU.jpg"
         },
         {
             "id": "S7D-035",
             "number": "035/067",
-            "name": "ガラル ニャイキング",
+            "name": "ガラルニャイキング",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039704_P_GARARUNYAIKINGU.jpg"
         },
@@ -341,7 +341,7 @@
             "id": "S7D-049",
             "number": "049/067",
             "name": "ジュラルドンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039718_P_JURARUDONVMAX.jpg"
         },
         {
@@ -553,6 +553,83 @@
             "name": "モノマネむすめ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7D/039936_T_MONOMANEMUSUME.jpg"
+        },
+        {
+            "id": "S7D-080",
+            "number": "080/067",
+            "name": "ルガルガンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10080.jpg"
+        },
+        {
+            "id": "S7D-081",
+            "number": "081/067",
+            "name": "ダストダスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10081.jpg"
+        },
+        {
+            "id": "S7D-082",
+            "number": "082/067",
+            "name": "ジュラルドンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10082.jpg"
+        },
+        {
+            "id": "S7D-083",
+            "number": "083/067",
+            "name": "ジュラルドンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10083.jpg"
+        },
+        {
+            "id": "S7D-084",
+            "number": "084/067",
+            "name": "キバナ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10084.jpg"
+        },
+        {
+            "id": "S7D-085",
+            "number": "085/067",
+            "name": "スクールガール",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10085.jpg"
+        },
+        {
+            "id": "S7D-086",
+            "number": "086/067",
+            "name": "モノマネむすめ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10086.jpg"
+        },
+        {
+            "id": "S7D-087",
+            "number": "087/067",
+            "name": "クレセリア",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10087.jpg"
+        },
+        {
+            "id": "S7D-088",
+            "number": "088/067",
+            "name": "フルフェイスガード",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10088.jpg"
+        },
+        {
+            "id": "S7D-089",
+            "number": "089/067",
+            "name": "結晶の洞窟",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10089.jpg"
+        },
+        {
+            "id": "S7D-090",
+            "number": "090/067",
+            "name": "基本鋼エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07d/10090.jpg"
         }
     ]
 }

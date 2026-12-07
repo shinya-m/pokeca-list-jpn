@@ -18,7 +18,7 @@
         {
             "id": "S4a-003",
             "number": "003/190",
-            "name": "ジュナイパー",
+            "name": "ジュナイパー(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038648_P_JUNAIPA.jpg"
         },
@@ -32,7 +32,7 @@
         {
             "id": "S4a-005",
             "number": "005/190",
-            "name": "グソクムシャ",
+            "name": "グソクムシャ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038650_P_GUSOKUMUSHA.jpg"
         },
@@ -53,7 +53,7 @@
         {
             "id": "S4a-008",
             "number": "008/190",
-            "name": "ゴリランダー",
+            "name": "ゴリランダー(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038653_P_GORIRANDA.jpg"
         },
@@ -68,7 +68,7 @@
             "id": "S4a-010",
             "number": "010/190",
             "name": "ゴリランダーVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038655_P_GORIRANDAVMAX.jpg"
         },
         {
@@ -123,21 +123,21 @@
         {
             "id": "S4a-018",
             "number": "018/190",
-            "name": "アップリュー",
+            "name": "アップリュー(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038663_P_APPURYU.jpg"
         },
         {
             "id": "S4a-019",
             "number": "019/190",
-            "name": "タルップル",
+            "name": "タルップル(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038664_P_TARUPPURU.jpg"
         },
         {
             "id": "S4a-020",
             "number": "020/190",
-            "name": "ヒードラン",
+            "name": "ヒードラン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038665_P_HIDORAN.jpg"
         },
@@ -145,7 +145,7 @@
             "id": "S4a-021",
             "number": "021/190",
             "name": "レシラム",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038666_P_RESHIRAMU.jpg"
         },
         {
@@ -165,7 +165,7 @@
         {
             "id": "S4a-024",
             "number": "024/190",
-            "name": "エースバーン",
+            "name": "エースバーン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038669_P_ESUBAN.jpg"
         },
@@ -194,20 +194,20 @@
             "id": "S4a-028",
             "number": "028/190",
             "name": "マルヤクデVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038673_P_MARUYAKUDEVMAX.jpg"
         },
         {
             "id": "S4a-029",
             "number": "029/190",
-            "name": "ガラル バリヤード",
+            "name": "ガラルバリヤード",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038674_P_GARARUBARIYADO.jpg"
         },
         {
             "id": "S4a-030",
             "number": "030/190",
-            "name": "ガラル バリコオル",
+            "name": "ガラルバリコオル",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038675_P_GARARUBARIKOORU.jpg"
         },
@@ -222,13 +222,13 @@
             "id": "S4a-032",
             "number": "032/190",
             "name": "ラプラスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038677_P_RAPURASUVMAX.jpg"
         },
         {
             "id": "S4a-033",
             "number": "033/190",
-            "name": "スイクン",
+            "name": "スイクン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038678_P_SUIKUN.jpg"
         },
@@ -242,7 +242,7 @@
         {
             "id": "S4a-035",
             "number": "035/190",
-            "name": "ミロカロス",
+            "name": "ミロカロス(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038680_P_MIROKAROSU.jpg"
         },
@@ -250,20 +250,20 @@
             "id": "S4a-036",
             "number": "036/190",
             "name": "カイオーガ",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038681_P_KAIOGA.jpg"
         },
         {
             "id": "S4a-037",
             "number": "037/190",
-            "name": "ガラル ダルマッカ",
+            "name": "ガラルダルマッカ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038682_P_GARARUDARUMAKKA.jpg"
         },
         {
             "id": "S4a-038",
             "number": "038/190",
-            "name": "ガラル ヒヒダルマ",
+            "name": "ガラルヒヒダルマ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038683_P_GARARUHIHIDARUMA.jpg"
         },
@@ -284,7 +284,7 @@
         {
             "id": "S4a-041",
             "number": "041/190",
-            "name": "インテレオン",
+            "name": "インテレオン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038686_P_INTEREON.jpg"
         },
@@ -333,21 +333,21 @@
         {
             "id": "S4a-048",
             "number": "048/190",
-            "name": "モスノウ",
+            "name": "モスノウ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038693_P_MOSUNOU.jpg"
         },
         {
             "id": "S4a-049",
             "number": "049/190",
-            "name": "コオリッポ",
+            "name": "コオリッポ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038694_P_KOORIPPO.jpg"
         },
         {
             "id": "S4a-050",
             "number": "050/190",
-            "name": "ウオノラゴン",
+            "name": "ウオノラゴン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038695_P_UONORAGON.jpg"
         },
@@ -368,7 +368,7 @@
         {
             "id": "S4a-053",
             "number": "053/190",
-            "name": "カプ・コケコ",
+            "name": "カプ・コケコ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038698_P_KAPUKOKEKO.jpg"
         },
@@ -382,7 +382,7 @@
         {
             "id": "S4a-055",
             "number": "055/190",
-            "name": "パルスワン",
+            "name": "パルスワン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038700_P_PARUSUWAN.jpg"
         },
@@ -403,7 +403,7 @@
         {
             "id": "S4a-058",
             "number": "058/190",
-            "name": "ストリンダー",
+            "name": "ストリンダー(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038703_P_SUTORINDA.jpg"
         },
@@ -418,7 +418,7 @@
             "id": "S4a-060",
             "number": "060/190",
             "name": "ストリンダーVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038705_P_SUTORINDAVMAX.jpg"
         },
         {
@@ -445,7 +445,7 @@
         {
             "id": "S4a-064",
             "number": "064/190",
-            "name": "パッチルドン",
+            "name": "パッチルドン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038709_P_PACCHIRUDON.jpg"
         },
@@ -459,21 +459,21 @@
         {
             "id": "S4a-066",
             "number": "066/190",
-            "name": "ピクシー",
+            "name": "ピクシー(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038711_P_PIKUSHI.jpg"
         },
         {
             "id": "S4a-067",
             "number": "067/190",
-            "name": "ガラル ポニータ",
+            "name": "ガラルポニータ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038712_P_GARARUPONITA.jpg"
         },
         {
             "id": "S4a-068",
             "number": "068/190",
-            "name": "ガラル ギャロップ",
+            "name": "ガラルギャロップ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038713_P_GARARUGYAROPPU.jpg"
         },
@@ -494,21 +494,21 @@
         {
             "id": "S4a-071",
             "number": "071/190",
-            "name": "ゲンガー",
+            "name": "ゲンガー(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038716_P_GENGA.jpg"
         },
         {
             "id": "S4a-072",
             "number": "072/190",
-            "name": "ガラル サニーゴ",
+            "name": "ガラルサニーゴ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038717_P_GARARUSANIGO.jpg"
         },
         {
             "id": "S4a-073",
             "number": "073/190",
-            "name": "ガラル サニゴーン",
+            "name": "ガラルサニゴーン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038718_P_GARARUSANIGON.jpg"
         },
@@ -557,7 +557,7 @@
         {
             "id": "S4a-080",
             "number": "080/190",
-            "name": "ブリムオン",
+            "name": "ブリムオン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038725_P_BURIMUON.jpg"
         },
@@ -606,7 +606,7 @@
         {
             "id": "S4a-087",
             "number": "087/190",
-            "name": "ドラパルト",
+            "name": "ドラパルト(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038732_P_DORAPARUTO.jpg"
         },
@@ -621,34 +621,34 @@
             "id": "S4a-089",
             "number": "089/190",
             "name": "ドラパルトVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038734_P_DORAPARUTOVMAX.jpg"
         },
         {
             "id": "S4a-090",
             "number": "090/190",
-            "name": "ガラル カモネギ",
+            "name": "ガラルカモネギ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038735_P_GARARUKAMONEGI.jpg"
         },
         {
             "id": "S4a-091",
             "number": "091/190",
-            "name": "ガラル ネギガナイト",
+            "name": "ガラルネギガナイト(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038736_P_GARARUNEGIGANAITO.jpg"
         },
         {
             "id": "S4a-092",
             "number": "092/190",
-            "name": "ガラル デスマス",
+            "name": "ガラルデスマス",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038737_P_GARARUDESUMASU.jpg"
         },
         {
             "id": "S4a-093",
             "number": "093/190",
-            "name": "ガラル デスバーン",
+            "name": "ガラルデスバーン",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038738_P_GARARUDESUBAN.jpg"
         },
@@ -669,7 +669,7 @@
         {
             "id": "S4a-096",
             "number": "096/190",
-            "name": "セキタンザン",
+            "name": "セキタンザン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038741_P_SEKITANZAN.jpg"
         },
@@ -718,7 +718,7 @@
         {
             "id": "S4a-103",
             "number": "103/190",
-            "name": "イシヘンジン",
+            "name": "イシヘンジン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038748_P_ISHIHENJIN.jpg"
         },
@@ -732,7 +732,7 @@
         {
             "id": "S4a-105",
             "number": "105/190",
-            "name": "ガラル マタドガス",
+            "name": "ガラルマタドガス(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038750_P_GARARUMATADOGASU.jpg"
         },
@@ -761,27 +761,27 @@
             "id": "S4a-109",
             "number": "109/190",
             "name": "クロバットVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038754_P_KUROBATTOVMAX.jpg"
         },
         {
             "id": "S4a-110",
             "number": "110/190",
-            "name": "ガラル ジグザグマ",
+            "name": "ガラルジグザグマ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038755_P_GARARUJIGUZAGUMA.jpg"
         },
         {
             "id": "S4a-111",
             "number": "111/190",
-            "name": "ガラル マッスグマ",
+            "name": "ガラルマッスグマ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038756_P_GARARUMASSUGUMA.jpg"
         },
         {
             "id": "S4a-112",
             "number": "112/190",
-            "name": "ガラル タチフサグマ",
+            "name": "ガラルタチフサグマ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038757_P_GARARUTACHIFUSAGUMA.jpg"
         },
@@ -795,7 +795,7 @@
         {
             "id": "S4a-114",
             "number": "114/190",
-            "name": "ドクロッグ",
+            "name": "ドクロッグ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038759_P_DOKUROGGU.jpg"
         },
@@ -817,13 +817,13 @@
             "id": "S4a-117",
             "number": "117/190",
             "name": "イベルタル",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038762_P_IBERUTARU.jpg"
         },
         {
             "id": "S4a-118",
             "number": "118/190",
-            "name": "フーパ",
+            "name": "フーパ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038763_P_FUPA.jpg"
         },
@@ -858,7 +858,7 @@
         {
             "id": "S4a-123",
             "number": "123/190",
-            "name": "オーロンゲ",
+            "name": "オーロンゲ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038768_P_ORONGE.jpg"
         },
@@ -873,27 +873,27 @@
             "id": "S4a-125",
             "number": "125/190",
             "name": "ムゲンダイナVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038770_P_MUGENDAINAVMAX.jpg"
         },
         {
             "id": "S4a-126",
             "number": "126/190",
-            "name": "ガラル ニャース",
+            "name": "ガラルニャース",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038771_P_GARARUNYASU.jpg"
         },
         {
             "id": "S4a-127",
             "number": "127/190",
-            "name": "ガラル ニャイキング",
+            "name": "ガラルニャイキング(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038772_P_GARARUNYAIKINGU.jpg"
         },
         {
             "id": "S4a-128",
             "number": "128/190",
-            "name": "ガラル マッギョ",
+            "name": "ガラルマッギョ",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038773_P_GARARUMAGGYO.jpg"
         },
@@ -935,21 +935,21 @@
         {
             "id": "S4a-134",
             "number": "134/190",
-            "name": "ダイオウドウ",
+            "name": "ダイオウドウ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038779_P_DAIOUDOU.jpg"
         },
         {
             "id": "S4a-135",
             "number": "135/190",
-            "name": "ジュラルドン",
+            "name": "ジュラルドン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038780_P_JURARUDON.jpg"
         },
         {
             "id": "S4a-136",
             "number": "136/190",
-            "name": "ザシアン",
+            "name": "ザシアン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038781_P_ZASHIAN.jpg"
         },
@@ -963,7 +963,7 @@
         {
             "id": "S4a-138",
             "number": "138/190",
-            "name": "ザマゼンタ",
+            "name": "ザマゼンタ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038783_P_ZAMAZENTA.jpg"
         },
@@ -985,7 +985,7 @@
             "id": "S4a-141",
             "number": "141/190",
             "name": "メタモンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038786_P_METAMONVMAX.jpg"
         },
         {
@@ -1026,7 +1026,7 @@
         {
             "id": "S4a-147",
             "number": "147/190",
-            "name": "ヤレユータン",
+            "name": "ヤレユータン(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038792_P_YAREYUTAN.jpg"
         },
@@ -1215,7 +1215,7 @@
         {
             "id": "S4a-174",
             "number": "174/190",
-            "name": "博士の研究",
+            "name": "博士の研究[マグノリア博士](R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038819_T_HAKASENOKENKYUUMAGUNORIAHAKASE.jpg"
         },
@@ -1229,14 +1229,14 @@
         {
             "id": "S4a-176",
             "number": "176/190",
-            "name": "ボスの指令",
+            "name": "ボスの指令[サカキ](R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038821_T_BOSUNOSHIREISAKAKI.jpg"
         },
         {
             "id": "S4a-177",
             "number": "177/190",
-            "name": "マリィ",
+            "name": "マリィ(R仕様)",
             "rarity": "-",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038822_T_MARII.jpg"
         },
@@ -1530,14 +1530,14 @@
         {
             "id": "S4a-219",
             "number": "219/190",
-            "name": "ガラル バリヤード",
+            "name": "ガラルバリヤード",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038951_P_GARARUBARIYADO.jpg"
         },
         {
             "id": "S4a-220",
             "number": "220/190",
-            "name": "ガラル バリコオル",
+            "name": "ガラルバリコオル",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038952_P_GARARUBARIKOORU.jpg"
         },
@@ -1551,14 +1551,14 @@
         {
             "id": "S4a-222",
             "number": "222/190",
-            "name": "ガラル ダルマッカ",
+            "name": "ガラルダルマッカ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038954_P_GARARUDARUMAKKA.jpg"
         },
         {
             "id": "S4a-223",
             "number": "223/190",
-            "name": "ガラル ヒヒダルマ",
+            "name": "ガラルヒヒダルマ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038955_P_GARARUHIHIDARUMA.jpg"
         },
@@ -1719,28 +1719,28 @@
         {
             "id": "S4a-246",
             "number": "246/190",
-            "name": "ガラル ポニータ",
+            "name": "ガラルポニータ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038978_P_GARARUPONITA.jpg"
         },
         {
             "id": "S4a-247",
             "number": "247/190",
-            "name": "ガラル ギャロップ",
+            "name": "ガラルギャロップ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038979_P_GARARUGYAROPPU.jpg"
         },
         {
             "id": "S4a-248",
             "number": "248/190",
-            "name": "ガラル サニーゴ",
+            "name": "ガラルサニーゴ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038980_P_GARARUSANIGO.jpg"
         },
         {
             "id": "S4a-249",
             "number": "249/190",
-            "name": "ガラル サニゴーン",
+            "name": "ガラルサニゴーン",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038981_P_GARARUSANIGON.jpg"
         },
@@ -1831,28 +1831,28 @@
         {
             "id": "S4a-262",
             "number": "262/190",
-            "name": "ガラル カモネギ",
+            "name": "ガラルカモネギ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038994_P_GARARUKAMONEGI.jpg"
         },
         {
             "id": "S4a-263",
             "number": "263/190",
-            "name": "ガラル ネギガナイト",
+            "name": "ガラルネギガナイト",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038995_P_GARARUNEGIGANAITO.jpg"
         },
         {
             "id": "S4a-264",
             "number": "264/190",
-            "name": "ガラル デスマス",
+            "name": "ガラルデスマス",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038996_P_GARARUDESUMASU.jpg"
         },
         {
             "id": "S4a-265",
             "number": "265/190",
-            "name": "ガラル デスバーン",
+            "name": "ガラルデスバーン",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/038997_P_GARARUDESUBAN.jpg"
         },
@@ -1929,28 +1929,28 @@
         {
             "id": "S4a-276",
             "number": "276/190",
-            "name": "ガラル マタドガス",
+            "name": "ガラルマタドガス",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/039008_P_GARARUMATADOGASU.jpg"
         },
         {
             "id": "S4a-277",
             "number": "277/190",
-            "name": "ガラル ジグザグマ",
+            "name": "ガラルジグザグマ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/039009_P_GARARUJIGUZAGUMA.jpg"
         },
         {
             "id": "S4a-278",
             "number": "278/190",
-            "name": "ガラル マッスグマ",
+            "name": "ガラルマッスグマ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/039010_P_GARARUMASSUGUMA.jpg"
         },
         {
             "id": "S4a-279",
             "number": "279/190",
-            "name": "ガラル タチフサグマ",
+            "name": "ガラルタチフサグマ",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/039011_P_GARARUTACHIFUSAGUMA.jpg"
         },
@@ -1992,14 +1992,14 @@
         {
             "id": "S4a-285",
             "number": "285/190",
-            "name": "ガラル ニャース",
+            "name": "ガラルニャース",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/039017_P_GARARUNYASU.jpg"
         },
         {
             "id": "S4a-286",
             "number": "286/190",
-            "name": "ガラル ニャイキング",
+            "name": "ガラルニャイキング",
             "rarity": "S",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/039018_P_GARARUNYAIKINGU.jpg"
         },
@@ -2282,6 +2282,34 @@
             "name": "ウッウV",
             "rarity": "SSR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4a/039058_P_UTSUUV.jpg"
+        },
+        {
+            "id": "S4a-327",
+            "number": "327/190",
+            "name": "ムゲンダイナV",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04a/10451.jpg"
+        },
+        {
+            "id": "S4a-328",
+            "number": "328/190",
+            "name": "ムゲンダイナVMAX",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04a/10452.jpg"
+        },
+        {
+            "id": "S4a-329",
+            "number": "329/190",
+            "name": "ザシアンV",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04a/10453.jpg"
+        },
+        {
+            "id": "S4a-330",
+            "number": "330/190",
+            "name": "ザマゼンタV",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04a/10454.jpg"
         }
     ]
 }

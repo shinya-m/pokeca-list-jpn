@@ -54,7 +54,7 @@
             "id": "S7R-008",
             "number": "008/067",
             "name": "オーロットVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7R/039744_P_OROTTOVMAX.jpg"
         },
         {
@@ -145,20 +145,20 @@
             "id": "S7R-021",
             "number": "021/067",
             "name": "ギャラドスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7R/039757_P_GYARADOSUVMAX.jpg"
         },
         {
             "id": "S7R-022",
             "number": "022/067",
-            "name": "ガラル ダルマッカ",
+            "name": "ガラルダルマッカ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7R/039758_P_GARARUDARUMAKKA.jpg"
         },
         {
             "id": "S7R-023",
             "number": "023/067",
-            "name": "ガラル ヒヒダルマ",
+            "name": "ガラルヒヒダルマ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7R/039759_P_GARARUHIHIDARUMA.jpg"
         },
@@ -327,7 +327,7 @@
             "id": "S7R-047",
             "number": "047/067",
             "name": "レックウザVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7R/039783_P_REKKUUZAVMAX.jpg"
         },
         {
@@ -553,6 +553,83 @@
             "name": "ヒガナの決意",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S7R/039948_T_HIGANANOKETSUI.jpg"
+        },
+        {
+            "id": "S7R-080",
+            "number": "080/067",
+            "name": "オーロットVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10080.jpg"
+        },
+        {
+            "id": "S7R-081",
+            "number": "081/067",
+            "name": "ギャラドスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10081.jpg"
+        },
+        {
+            "id": "S7R-082",
+            "number": "082/067",
+            "name": "レックウザVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10082.jpg"
+        },
+        {
+            "id": "S7R-083",
+            "number": "083/067",
+            "name": "レックウザVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10083.jpg"
+        },
+        {
+            "id": "S7R-084",
+            "number": "084/067",
+            "name": "サナ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10084.jpg"
+        },
+        {
+            "id": "S7R-085",
+            "number": "085/067",
+            "name": "スクールボーイ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10085.jpg"
+        },
+        {
+            "id": "S7R-086",
+            "number": "086/067",
+            "name": "ヒガナの決意",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10086.jpg"
+        },
+        {
+            "id": "S7R-087",
+            "number": "087/067",
+            "name": "ユキメノコ",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10087.jpg"
+        },
+        {
+            "id": "S7R-088",
+            "number": "088/067",
+            "name": "トイキャッチャー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10088.jpg"
+        },
+        {
+            "id": "S7R-089",
+            "number": "089/067",
+            "name": "嵐の山脈",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10089.jpg"
+        },
+        {
+            "id": "S7R-090",
+            "number": "090/067",
+            "name": "基本雷エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s07r/10090.jpg"
         }
     ]
 }

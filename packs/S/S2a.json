@@ -12,7 +12,7 @@
             "id": "S2a-002",
             "number": "002/070",
             "name": "バタフリーVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038064_P_BATAFURIVMAX.jpg"
         },
         {
@@ -117,20 +117,20 @@
             "id": "S2a-017",
             "number": "017/070",
             "name": "マルヤクデVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038079_P_MARUYAKUDEVMAX.jpg"
         },
         {
             "id": "S2a-018",
             "number": "018/070",
-            "name": "ガラル バリヤード",
+            "name": "ガラルバリヤード",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038080_P_GARARUBARIYADO.jpg"
         },
         {
             "id": "S2a-019",
             "number": "019/070",
-            "name": "ガラル バリコオル",
+            "name": "ガラルバリコオル",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038081_P_GARARUBARIKOORU.jpg"
         },
@@ -215,7 +215,7 @@
             "id": "S2a-031",
             "number": "031/070",
             "name": "サーナイトVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038093_P_SANAITOVMAX.jpg"
         },
         {
@@ -368,7 +368,7 @@
         {
             "id": "S2a-053",
             "number": "053/070",
-            "name": "ボスゴドラ",
+            "name": "ボスコドラ",
             "rarity": "R",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038115_P_BOSUGODORA.jpg"
         },
@@ -382,7 +382,7 @@
         {
             "id": "S2a-055",
             "number": "055/070",
-            "name": "ガラル マッギョV",
+            "name": "ガラルマッギョV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038117_P_GARARUMAGGYOV.jpg"
         },
@@ -529,7 +529,7 @@
         {
             "id": "S2a-076",
             "number": "076/070",
-            "name": "ガラル マッギョV",
+            "name": "ガラルマッギョV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038244_P_GARARUMAGGYOV.jpg"
         },
@@ -546,6 +546,62 @@
             "name": "ポケモンブリーダーの育成",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S2a/038246_T_POKEMONBURIDANOIKUSEI.jpg"
+        },
+        {
+            "id": "S2a-079",
+            "number": "079/070",
+            "name": "バタフリーVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10079.jpg"
+        },
+        {
+            "id": "S2a-080",
+            "number": "080/070",
+            "name": "マルヤクデVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10080.jpg"
+        },
+        {
+            "id": "S2a-081",
+            "number": "081/070",
+            "name": "サーナイトVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10081.jpg"
+        },
+        {
+            "id": "S2a-082",
+            "number": "082/070",
+            "name": "カブ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10082.jpg"
+        },
+        {
+            "id": "S2a-083",
+            "number": "083/070",
+            "name": "ポケモンブリーダーの育成",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10083.jpg"
+        },
+        {
+            "id": "S2a-084",
+            "number": "084/070",
+            "name": "ゴリランダー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10084.jpg"
+        },
+        {
+            "id": "S2a-085",
+            "number": "085/070",
+            "name": "妖しいカンヅメ",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10085.jpg"
+        },
+        {
+            "id": "S2a-086",
+            "number": "086/070",
+            "name": "ビッグパラソル",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s02a/10086.jpg"
         }
     ]
 }

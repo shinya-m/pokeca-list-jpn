@@ -26,7 +26,7 @@
             "id": "S6K-004",
             "number": "004/070",
             "name": "セレビィVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6K/039435_P_SEREBIIVMAX.jpg"
         },
         {
@@ -257,7 +257,7 @@
             "id": "S6K-037",
             "number": "037/070",
             "name": "こくばバドレックスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6K/039468_P_KOKUBABADOREKKUSUVMAX.jpg"
         },
         {
@@ -319,7 +319,7 @@
         {
             "id": "S6K-046",
             "number": "046/070",
-            "name": "ガラル マタドガス",
+            "name": "ガラルマタドガス",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6K/039477_P_GARARUMATADOGASU.jpg"
         },
@@ -348,7 +348,7 @@
             "id": "S6K-050",
             "number": "050/070",
             "name": "メタグロスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6K/039481_P_METAGUROSUVMAX.jpg"
         },
         {
@@ -581,6 +581,90 @@
             "name": "ズミ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6K/039524_T_ZUMI.jpg"
+        },
+        {
+            "id": "S6K-084",
+            "number": "084/070",
+            "name": "セレビィVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10084.jpg"
+        },
+        {
+            "id": "S6K-085",
+            "number": "085/070",
+            "name": "こくばバドレックスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10085.jpg"
+        },
+        {
+            "id": "S6K-086",
+            "number": "086/070",
+            "name": "こくばバドレックスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10086.jpg"
+        },
+        {
+            "id": "S6K-087",
+            "number": "087/070",
+            "name": "メタグロスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10087.jpg"
+        },
+        {
+            "id": "S6K-088",
+            "number": "088/070",
+            "name": "カトレア",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10088.jpg"
+        },
+        {
+            "id": "S6K-089",
+            "number": "089/070",
+            "name": "キクコ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10089.jpg"
+        },
+        {
+            "id": "S6K-090",
+            "number": "090/070",
+            "name": "シャクヤ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10090.jpg"
+        },
+        {
+            "id": "S6K-091",
+            "number": "091/070",
+            "name": "ズミ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10091.jpg"
+        },
+        {
+            "id": "S6K-092",
+            "number": "092/070",
+            "name": "マルマイン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10092.jpg"
+        },
+        {
+            "id": "S6K-093",
+            "number": "093/070",
+            "name": "霧の水晶",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10093.jpg"
+        },
+        {
+            "id": "S6K-094",
+            "number": "094/070",
+            "name": "やまびこホーン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10094.jpg"
+        },
+        {
+            "id": "S6K-095",
+            "number": "095/070",
+            "name": "基本超エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06k/10095.jpg"
         }
     ]
 }

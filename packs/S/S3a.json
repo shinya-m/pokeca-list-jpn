@@ -61,7 +61,7 @@
             "id": "S3a-009",
             "number": "009/076",
             "name": "セレビィ",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038415_P_SEREBII.jpg"
         },
         {
@@ -103,7 +103,7 @@
             "id": "S3a-015",
             "number": "015/076",
             "name": "ライコウ",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038421_P_RAIKOU.jpg"
         },
         {
@@ -222,14 +222,14 @@
             "id": "S3a-032",
             "number": "032/076",
             "name": "マホイップVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038438_P_MAHOIPPUVMAX.jpg"
         },
         {
             "id": "S3a-033",
             "number": "033/076",
             "name": "ザシアン",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038439_P_ZASHIAN.jpg"
         },
         {
@@ -299,14 +299,14 @@
             "id": "S3a-043",
             "number": "043/076",
             "name": "セキタンザンVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038449_P_SEKITANZANVMAX.jpg"
         },
         {
             "id": "S3a-044",
             "number": "044/076",
             "name": "ザマゼンタ",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038450_P_ZAMAZENTA.jpg"
         },
         {
@@ -348,7 +348,7 @@
             "id": "S3a-050",
             "number": "050/076",
             "name": "ジラーチ",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038456_P_JIRACHI.jpg"
         },
         {
@@ -368,7 +368,7 @@
         {
             "id": "S3a-053",
             "number": "053/076",
-            "name": "ガラル マッギョ",
+            "name": "ガラルマッギョ",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038459_P_GARARUMAGGYO.jpg"
         },
@@ -390,7 +390,7 @@
             "id": "S3a-056",
             "number": "056/076",
             "name": "レックウザ",
-            "rarity": "-",
+            "rarity": "A",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038462_P_REKKUUZA.jpg"
         },
         {
@@ -411,7 +411,7 @@
             "id": "S3a-059",
             "number": "059/076",
             "name": "トゲキッスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038465_P_TOGEKISSUVMAX.jpg"
         },
         {
@@ -595,6 +595,69 @@
             "name": "ポプラ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S3a/038607_T_POPURA.jpg"
+        },
+        {
+            "id": "S3a-086",
+            "number": "086/076",
+            "name": "マホイップVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10086.jpg"
+        },
+        {
+            "id": "S3a-087",
+            "number": "087/076",
+            "name": "セキタンザンVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10087.jpg"
+        },
+        {
+            "id": "S3a-088",
+            "number": "088/076",
+            "name": "トゲキッスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10088.jpg"
+        },
+        {
+            "id": "S3a-089",
+            "number": "089/076",
+            "name": "おとなのおねえさん",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10089.jpg"
+        },
+        {
+            "id": "S3a-090",
+            "number": "090/076",
+            "name": "オニオン",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10090.jpg"
+        },
+        {
+            "id": "S3a-091",
+            "number": "091/076",
+            "name": "ポプラ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10091.jpg"
+        },
+        {
+            "id": "S3a-092",
+            "number": "092/076",
+            "name": "ヤレユータン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10092.jpg"
+        },
+        {
+            "id": "S3a-093",
+            "number": "093/076",
+            "name": "英雄のメダル",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10093.jpg"
+        },
+        {
+            "id": "S3a-094",
+            "number": "094/076",
+            "name": "タフネスマント",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s03a/10094.jpg"
         }
     ]
 }

@@ -61,7 +61,7 @@
             "id": "S4-009",
             "number": "009/100",
             "name": "イオルブVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038507_P_IORUBUVMAX.jpg"
         },
         {
@@ -158,15 +158,15 @@
         {
             "id": "S4-023",
             "number": "023/100",
-            "name": "ガラル ヒヒダルマV",
+            "name": "ガラルヒヒダルマV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038521_P_GARARUHIHIDARUMAV.jpg"
         },
         {
             "id": "S4-024",
             "number": "024/100",
-            "name": "ガラル ヒヒダルマVMAX",
-            "rarity": "-",
+            "name": "ガラルヒヒダルマVMAX",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038522_P_GARARUHIHIDARUMAVMAX.jpg"
         },
         {
@@ -215,7 +215,7 @@
             "id": "S4-031",
             "number": "031/100",
             "name": "ピカチュウVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038529_P_PIKACHUUVMAX.jpg"
         },
         {
@@ -452,7 +452,7 @@
         {
             "id": "S4-065",
             "number": "065/100",
-            "name": "ガラル ネギガナイトV",
+            "name": "ガラルネギガナイトV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038563_P_GARARUNEGIGANAITOV.jpg"
         },
@@ -522,14 +522,14 @@
         {
             "id": "S4-075",
             "number": "075/100",
-            "name": "ガラル ニャース",
+            "name": "ガラルニャース",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038573_P_GARARUNYASU.jpg"
         },
         {
             "id": "S4-076",
             "number": "076/100",
-            "name": "ガラル ニャイキング",
+            "name": "ガラルニャイキング",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038574_P_GARARUNYAIKINGU.jpg"
         },
@@ -565,7 +565,7 @@
             "id": "S4-081",
             "number": "081/100",
             "name": "ギルガルドVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038579_P_GIRUGARUDOVMAX.jpg"
         },
         {
@@ -718,7 +718,7 @@
         {
             "id": "S4-103",
             "number": "103/100",
-            "name": "ガラル ヒヒダルマV",
+            "name": "ガラルヒヒダルマV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038914_P_GARARUHIHIDARUMAV.jpg"
         },
@@ -739,7 +739,7 @@
         {
             "id": "S4-106",
             "number": "106/100",
-            "name": "ガラル ネギガナイトV",
+            "name": "ガラルネギガナイトV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038917_P_GARARUNEGIGANAITOV.jpg"
         },
@@ -777,6 +777,76 @@
             "name": "ルリナ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S4/038922_T_RURINA.jpg"
+        },
+        {
+            "id": "S4-112",
+            "number": "112/100",
+            "name": "イオルブVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10112.jpg"
+        },
+        {
+            "id": "S4-113",
+            "number": "113/100",
+            "name": "ガラルヒヒダルマVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10113.jpg"
+        },
+        {
+            "id": "S4-114",
+            "number": "114/100",
+            "name": "ピカチュウVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10114.jpg"
+        },
+        {
+            "id": "S4-115",
+            "number": "115/100",
+            "name": "ギルガルドVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10115.jpg"
+        },
+        {
+            "id": "S4-116",
+            "number": "116/100",
+            "name": "サイトウ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10116.jpg"
+        },
+        {
+            "id": "S4-117",
+            "number": "117/100",
+            "name": "ダンデ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10117.jpg"
+        },
+        {
+            "id": "S4-118",
+            "number": "118/100",
+            "name": "ルリナ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10118.jpg"
+        },
+        {
+            "id": "S4-119",
+            "number": "119/100",
+            "name": "ガラルタチフサグマ",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10119.jpg"
+        },
+        {
+            "id": "S4-120",
+            "number": "120/100",
+            "name": "望遠スコープ",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10120.jpg"
+        },
+        {
+            "id": "S4-121",
+            "number": "121/100",
+            "name": "メモリーカプセル",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s04/10121.jpg"
         }
     ]
 }

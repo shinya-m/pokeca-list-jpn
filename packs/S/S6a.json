@@ -19,7 +19,7 @@
             "id": "S6a-003",
             "number": "003/069",
             "name": "リーフィアVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6a/039587_P_RIFIAVMAX.jpg"
         },
         {
@@ -173,7 +173,7 @@
             "id": "S6a-025",
             "number": "025/069",
             "name": "グレイシアVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6a/039609_P_GUREISHIAVMAX.jpg"
         },
         {
@@ -285,7 +285,7 @@
             "id": "S6a-041",
             "number": "041/069",
             "name": "ニンフィアVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6a/039625_P_NINFIAVMAX.jpg"
         },
         {
@@ -334,7 +334,7 @@
             "id": "S6a-048",
             "number": "048/069",
             "name": "ブラッキーVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6a/039632_P_BURAKKIVMAX.jpg"
         },
         {
@@ -609,6 +609,104 @@
             "name": "マクワ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S6a/039899_T_MAKUWA.jpg"
+        },
+        {
+            "id": "S6a-088",
+            "number": "088/069",
+            "name": "リーフィアVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10088.jpg"
+        },
+        {
+            "id": "S6a-089",
+            "number": "089/069",
+            "name": "リーフィアVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10089.jpg"
+        },
+        {
+            "id": "S6a-090",
+            "number": "090/069",
+            "name": "グレイシアVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10090.jpg"
+        },
+        {
+            "id": "S6a-091",
+            "number": "091/069",
+            "name": "グレイシアVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10091.jpg"
+        },
+        {
+            "id": "S6a-092",
+            "number": "092/069",
+            "name": "ニンフィアVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10092.jpg"
+        },
+        {
+            "id": "S6a-093",
+            "number": "093/069",
+            "name": "ニンフィアVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10093.jpg"
+        },
+        {
+            "id": "S6a-094",
+            "number": "094/069",
+            "name": "ブラッキーVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10094.jpg"
+        },
+        {
+            "id": "S6a-095",
+            "number": "095/069",
+            "name": "ブラッキーVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10095.jpg"
+        },
+        {
+            "id": "S6a-096",
+            "number": "096/069",
+            "name": "アロマなおねえさん",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10096.jpg"
+        },
+        {
+            "id": "S6a-097",
+            "number": "097/069",
+            "name": "マクワ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10097.jpg"
+        },
+        {
+            "id": "S6a-098",
+            "number": "098/069",
+            "name": "インテレオン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10098.jpg"
+        },
+        {
+            "id": "S6a-099",
+            "number": "099/069",
+            "name": "ぐんぐんシェイク",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10099.jpg"
+        },
+        {
+            "id": "S6a-100",
+            "number": "100/069",
+            "name": "ターフスタジアム",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10100.jpg"
+        },
+        {
+            "id": "S6a-101",
+            "number": "101/069",
+            "name": "基本悪エネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s06a/10101.jpg"
         }
     ]
 }

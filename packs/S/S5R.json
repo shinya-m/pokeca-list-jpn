@@ -89,7 +89,7 @@
             "id": "S5R-013",
             "number": "013/070",
             "name": "ビクティニVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5R/039143_P_BIKUTEINIVMAX.jpg"
         },
         {
@@ -137,14 +137,14 @@
         {
             "id": "S5R-020",
             "number": "020/070",
-            "name": "ガラル バリヤード",
+            "name": "ガラルバリヤード",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5R/039150_P_GARARUBARIYADO.jpg"
         },
         {
             "id": "S5R-021",
             "number": "021/070",
-            "name": "ガラル バリコオル",
+            "name": "ガラルバリコオル",
             "rarity": "U",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5R/039151_P_GARARUBARIKOORU.jpg"
         },
@@ -355,7 +355,7 @@
             "id": "S5R-051",
             "number": "051/070",
             "name": "れんげきウーラオスVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5R/039181_P_RENGEKIURAOSUVMAX.jpg"
         },
         {
@@ -390,7 +390,7 @@
             "id": "S5R-056",
             "number": "056/070",
             "name": "アーマーガアVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5R/039186_P_AMAGAAVMAX.jpg"
         },
         {
@@ -567,6 +567,76 @@
             "name": "モミ",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S5R/039511_T_MOMI.jpg"
+        },
+        {
+            "id": "S5R-082",
+            "number": "082/070",
+            "name": "ビクティニVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10082.jpg"
+        },
+        {
+            "id": "S5R-083",
+            "number": "083/070",
+            "name": "れんげきウーラオスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10083.jpg"
+        },
+        {
+            "id": "S5R-084",
+            "number": "084/070",
+            "name": "れんげきウーラオスVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10084.jpg"
+        },
+        {
+            "id": "S5R-085",
+            "number": "085/070",
+            "name": "アーマーガアVMAX",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10085.jpg"
+        },
+        {
+            "id": "S5R-086",
+            "number": "086/070",
+            "name": "コルニの気合い",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10086.jpg"
+        },
+        {
+            "id": "S5R-087",
+            "number": "087/070",
+            "name": "マスタード れんげきのかた",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10087.jpg"
+        },
+        {
+            "id": "S5R-088",
+            "number": "088/070",
+            "name": "モミ",
+            "rarity": "HR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10088.jpg"
+        },
+        {
+            "id": "S5R-089",
+            "number": "089/070",
+            "name": "オクタン",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10089.jpg"
+        },
+        {
+            "id": "S5R-090",
+            "number": "090/070",
+            "name": "レベルボール",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10090.jpg"
+        },
+        {
+            "id": "S5R-091",
+            "number": "091/070",
+            "name": "れんげきエネルギー",
+            "rarity": "UR",
+            "imageUrl": "https://card.yuyu-tei.jp/poc/front/s05r/10091.jpg"
         }
     ]
 }

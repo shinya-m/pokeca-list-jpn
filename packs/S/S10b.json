@@ -2,6 +2,62 @@
     "packId": "S10b",
     "cards": [
         {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本草エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041753_E_KIHONKUSAENERUGI.jpg"
+        },
+        {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本炎エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041754_E_KIHONHONOOENERUGI.jpg"
+        },
+        {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本水エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041755_E_KIHONMIZUENERUGI.jpg"
+        },
+        {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本雷エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041756_E_KIHONKAMINARIENERUGI.jpg"
+        },
+        {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本超エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041757_E_KIHONCHIXYOUENERUGI.jpg"
+        },
+        {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本闘エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041758_E_KIHONTOUENERUGI.jpg"
+        },
+        {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本悪エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041759_E_KIHONAKUENERUGI.jpg"
+        },
+        {
+            "id": "S10b-",
+            "number": "",
+            "name": "基本鋼エネルギー",
+            "rarity": "-",
+            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041760_E_KIHONHAGANEENERUGI.jpg"
+        },
+        {
             "id": "S10b-001",
             "number": "001/071",
             "name": "フシギダネ",
@@ -26,13 +82,13 @@
             "id": "S10b-004",
             "number": "004/071",
             "name": "かがやくフシギバナ",
-            "rarity": "-",
+            "rarity": "K",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041685_P_KAGAYAKUFUSHIGIBANA.jpg"
         },
         {
             "id": "S10b-005",
             "number": "005/071",
-            "name": "アローラ ナッシーV",
+            "name": "アローラナッシーV",
             "rarity": "RR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041686_P_ARORANASSHIV.jpg"
         },
@@ -75,7 +131,7 @@
             "id": "S10b-011",
             "number": "011/071",
             "name": "かがやくリザードン",
-            "rarity": "-",
+            "rarity": "K",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041692_P_KAGAYAKURIZADON.jpg"
         },
         {
@@ -124,7 +180,7 @@
             "id": "S10b-018",
             "number": "018/071",
             "name": "かがやくカメックス",
-            "rarity": "-",
+            "rarity": "K",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041699_P_KAGAYAKUKAMEKKUSU.jpg"
         },
         {
@@ -215,7 +271,7 @@
             "id": "S10b-031",
             "number": "031/071",
             "name": "ミュウツーVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041712_P_MIXYUUTSUVSTAR.jpg"
         },
         {
@@ -284,14 +340,14 @@
         {
             "id": "S10b-041",
             "number": "041/071",
-            "name": "アローラ コラッタ",
+            "name": "アローラコラッタ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041722_P_ARORAKORATTA.jpg"
         },
         {
             "id": "S10b-042",
             "number": "042/071",
-            "name": "アローラ ラッタ",
+            "name": "アローララッタ",
             "rarity": "C",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041723_P_ARORARATTA.jpg"
         },
@@ -334,7 +390,7 @@
             "id": "S10b-048",
             "number": "048/071",
             "name": "メルメタルVMAX",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041729_P_MERUMETARUVMAX.jpg"
         },
         {
@@ -348,7 +404,7 @@
             "id": "S10b-050",
             "number": "050/071",
             "name": "カイリューVSTAR",
-            "rarity": "-",
+            "rarity": "RRR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041731_P_KAIRIXYUVSTAR.jpg"
         },
         {
@@ -383,7 +439,7 @@
             "id": "S10b-055",
             "number": "055/071",
             "name": "かがやくイーブイ",
-            "rarity": "-",
+            "rarity": "K",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041736_P_KAGAYAKUIBUI.jpg"
         },
         {
@@ -499,65 +555,9 @@
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041752_T_POKESUTOPPU.jpg"
         },
         {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本草エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041753_E_KIHONKUSAENERUGI.jpg"
-        },
-        {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本炎エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041754_E_KIHONHONOOENERUGI.jpg"
-        },
-        {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本水エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041755_E_KIHONMIZUENERUGI.jpg"
-        },
-        {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本雷エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041756_E_KIHONKAMINARIENERUGI.jpg"
-        },
-        {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本超エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041757_E_KIHONCHIXYOUENERUGI.jpg"
-        },
-        {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本闘エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041758_E_KIHONTOUENERUGI.jpg"
-        },
-        {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本悪エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041759_E_KIHONAKUENERUGI.jpg"
-        },
-        {
-            "id": "S10b-",
-            "number": "",
-            "name": "基本鋼エネルギー",
-            "rarity": "-",
-            "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041760_E_KIHONHAGANEENERUGI.jpg"
-        },
-        {
             "id": "S10b-072",
             "number": "072/071",
-            "name": "アローラ ナッシーV",
+            "name": "アローラナッシーV",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041793_P_ARORANASSHIV.jpg"
         },
@@ -627,7 +627,7 @@
         {
             "id": "S10b-082",
             "number": "082/071",
-            "name": "博士の研究",
+            "name": "博士の研究[ウィロー博士]",
             "rarity": "SR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/041803_T_HAKASENOKENKIXYUUUIROHAKASE.jpg"
         },
@@ -676,7 +676,7 @@
         {
             "id": "S10b-089",
             "number": "089/071",
-            "name": "博士の研究",
+            "name": "博士の研究[ウィロー博士]",
             "rarity": "HR",
             "imageUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S10b/044916_T_HAKASENOKENKIXYUUUIROHAKASE.jpg"
         },
